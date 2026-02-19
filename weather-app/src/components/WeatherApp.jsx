@@ -10,6 +10,7 @@ const WeatherApp = () => {
         `https://api.openweathermap.org/data/2.5/weather?q=${city}&units=metric&appid=6190dddc4bf961ffbfef4a1a85ec7097`,
       );
       setWeather(response);
+      setCity('')
     //   console.log(response);
     } catch (error) {
       console.log("Issue in fetching weather data.", error);
